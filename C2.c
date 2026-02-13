@@ -11,7 +11,7 @@ int main(int argc, char* argv[]) {
     //printf("99 & 1 = %u b1_ = %u\n", b1, b1_);  // 1
     //printf("100 & 1 = %u b2 = %u\n", b2, b2_); // 0
     //printf("\n");
-
+    //
     size_t size_int = sizeof(int);
     size_t size_bool = sizeof(_Bool);
     size_t size_bool_lib = sizeof(bool);
